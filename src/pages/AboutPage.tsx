@@ -44,17 +44,26 @@ export default function AboutPage() {
               'linear-gradient(100deg, rgba(7,26,25,0.96) 0%, rgba(7,26,25,0.82) 55%, rgba(7,26,25,0.52) 100%)',
           }}
         />
-        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
-          <p className="text-xs tracking-[0.22em] uppercase text-[#E8C77E] font-medium mb-4">
-            About Cinedeon
-          </p>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl text-[#F5F3EC] leading-[1.1] max-w-3xl text-balance">
-            The World Is Full of Stories. Let&apos;s Discover Them.
-          </h1>
-          <p className="mt-6 text-base sm:text-lg text-[#F5F3EC]/82 leading-relaxed max-w-2xl">
-            Cinedeon is a global movie discovery and decision platform designed to make outstanding
-            cinema from every corner of the world easier to discover.
-          </p>
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-24 flex flex-col lg:flex-row lg:items-center justify-between gap-10">
+          <div className="max-w-2xl">
+            <p className="text-xs tracking-[0.22em] uppercase text-[#E8C77E] font-medium mb-4">
+              About Cinedeon
+            </p>
+            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl text-[#F5F3EC] leading-[1.1] text-balance">
+              The World Is Full of Stories. Let&apos;s Discover Them.
+            </h1>
+            <p className="mt-6 text-base sm:text-lg text-[#F5F3EC]/82 leading-relaxed max-w-2xl">
+              Cinedeon is a global movie discovery and decision platform designed to make outstanding
+              cinema from every corner of the world easier to discover.
+            </p>
+          </div>
+          <div className="shrink-0">
+            <img
+              src={CINEDEON_ASSETS.logo}
+              alt="Cinedeon official emblem"
+              className="w-48 sm:w-60 h-auto rounded-sm ring-1 ring-[#D6AD55]/40 shadow-[0_20px_50px_rgba(0,0,0,0.6)]"
+            />
+          </div>
         </div>
       </section>
 

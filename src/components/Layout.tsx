@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
+import { CINEDEON_ASSETS } from '../lib/assets';
 
 const NAV_LINKS = [
   { to: '/explore', label: 'Countries' },
@@ -11,19 +12,13 @@ const NAV_LINKS = [
   { to: '/about', label: 'About' },
 ];
 
-export function BrandMark({ className = 'w-5 h-5' }: { className?: string }) {
+export function BrandMark({ className = 'w-9 h-9' }: { className?: string }) {
   return (
-    <svg
-      viewBox="0 0 28 28"
-      fill="none"
-      className={className}
-      aria-hidden="true"
-    >
-      <circle cx="14" cy="14" r="11.5" stroke="#D6AD55" strokeWidth="1.5" />
-      <ellipse cx="14" cy="14" rx="5.2" ry="11.5" stroke="#D6AD55" strokeWidth="1.2" strokeOpacity="0.8" />
-      <path d="M3.5 14h21" stroke="#D6AD55" strokeWidth="1.1" strokeOpacity="0.6" />
-      <path d="M12.2 10.6L17.8 14L12.2 17.4V10.6Z" fill="#D6AD55" />
-    </svg>
+    <img
+      src={CINEDEON_ASSETS.logo}
+      alt="Cinedeon logo"
+      className={`${className} rounded-sm object-cover object-center ring-1 ring-[#D6AD55]/35 bg-[#071A19]`}
+    />
   );
 }
 
@@ -61,7 +56,7 @@ export default function Layout() {
             className="flex items-center gap-2.5 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-[#D6AD55]"
             aria-label="Cinedeon Home"
           >
-            <BrandMark className="w-6 h-6 shrink-0" />
+            <BrandMark className="w-9 h-9 shrink-0" />
             <span className="font-display text-xl tracking-[0.14em] font-semibold text-[#F5F3EC] whitespace-nowrap">
               CINEDEON
             </span>
@@ -160,18 +155,16 @@ export default function Layout() {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-14 sm:py-16">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-[#F5F3EC]/10">
             <div className="md:col-span-4 space-y-4">
-              <Link to="/" className="inline-flex items-center gap-2.5">
-                <BrandMark className="w-6 h-6" />
-                <span className="font-display text-xl tracking-[0.14em] font-semibold text-[#F5F3EC]">
-                  CINEDEON
-                </span>
+              <Link to="/" className="inline-block group" aria-label="Cinedeon Home">
+                <img
+                  src={CINEDEON_ASSETS.logo}
+                  alt="Cinedeon — Discover the World's Greatest Stories. Come. Discover. Live."
+                  className="w-36 sm:w-40 h-auto rounded-sm ring-1 ring-[#D6AD55]/30 transition-all duration-300 group-hover:ring-[#D6AD55]/70"
+                />
               </Link>
-              <p className="text-sm text-[#D6AD55] tracking-wide font-medium">
-                Discover the World&apos;s Greatest Stories.
-              </p>
               <p className="text-sm text-[#A7B2AE] leading-relaxed max-w-sm">
-                Come. Discover. Live. A global movie discovery companion designed to help you find
-                extraordinary cinema across borders in under a minute.
+                A global movie discovery companion designed to help you find extraordinary cinema
+                across borders in under a minute.
               </p>
             </div>
 

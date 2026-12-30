@@ -119,7 +119,7 @@ export default function HomePage() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#071A19] via-transparent to-[#071A19]/40" />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 py-20 lg:py-28 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 py-20 lg:py-28 w-full flex flex-col lg:flex-row lg:items-center justify-between gap-12">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
@@ -157,6 +157,19 @@ export default function HomePage() {
                 Try Quick Spin
               </Link>
             </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+            className="hidden lg:block shrink-0"
+          >
+            <img
+              src={CINEDEON_ASSETS.logo}
+              alt="Cinedeon — Discover the World's Greatest Stories"
+              className="w-72 xl:w-80 h-auto rounded-sm ring-1 ring-[#D6AD55]/40 shadow-[0_28px_70px_rgba(0,0,0,0.68)]"
+            />
           </motion.div>
         </div>
       </section>
