@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cinema-bg: #071A19;
+  --color-cinema-emerald: #092A27;
+  --color-cinema-sea: #063B35;
+  --color-cinema-gold: #D6AD55;
+  --color-cinema-gold-light: #E8C77E;
+  --color-cinema-ivory: #F5F3EC;
+  --color-cinema-muted: #A7B2AE;
+  --color-cinema-red: #A83A36;
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --cinema-bg: #071A19;
+  --cinema-surface: #092A27;
+  --cinema-surface-elevated: #0B322E;
+  --cinema-sea: #063B35;
+  --cinema-gold: #D6AD55;
+  --cinema-gold-light: #E8C77E;
+  --cinema-ivory: #F5F3EC;
+  --cinema-muted: #A7B2AE;
+  --cinema-red: #A83A36;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--cinema-bg);
+  color: var(--cinema-ivory);
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--cinema-bg);
+  color: var(--cinema-ivory);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Refined dark emerald scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #071A19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #144741;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D6AD55;
+}
+
+/* Accessible focus rings */
+:focus-visible {
+  outline: 2px solid #D6AD55;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle film grain overlay used sparingly on hero & poster plates */
+.film-grain {
+  background-image: radial-gradient(rgba(245, 243, 236, 0.035) 1px, transparent 0);
+  background-size: 3px 3px;
+}

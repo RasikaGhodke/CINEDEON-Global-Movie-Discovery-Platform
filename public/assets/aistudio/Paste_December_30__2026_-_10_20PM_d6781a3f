@@ -1,0 +1,1096 @@
+# CINEDEON – COMPLETE WEBSITE DEVELOPMENT MASTER PROMPT
+
+## ROLE AND OBJECTIVE
+
+Act as an expert full-stack developer, senior UI/UX designer, software architect, database engineer and product designer.
+
+Your task is to design and develop a complete, premium, production-ready movie discovery platform named:
+
+**CINEDEON**
+
+Primary tagline:
+"DISCOVER THE WORLD'S GREATEST STORIES."
+
+Supporting tagline:
+"COME. DISCOVER. LIVE."
+
+Reference document: Attached Cinedeon Project Brief PDF.
+
+Read and follow the attached PDF carefully. It contains the product vision, business requirements, core user journey, MVP features, brand identity, technical expectations and development scope.
+
+Build a unique global movie discovery platform inspired by the ease of discovery offered by Letterboxd, but with a distinctive country-first browsing experience and interactive world map.
+
+IMPORTANT: This must be a fully functional website, not a static mockup, landing page or design prototype.
+
+Develop all essential pages, components, navigation, interactions, data integration and responsive layouts.
+
+Do not stop after building the homepage.
+
+---
+
+# PART 1: BRAND IDENTITY AND VISUAL DESIGN
+
+## 1.1 Brand Personality
+
+Cinedeon must feel:
+
+- Premium and sophisticated.
+- Cinematic and immersive.
+- International and culturally diverse.
+- Modern and technologically advanced.
+- Elegant but welcoming.
+- Trustworthy and easy to navigate.
+
+The design should communicate the excitement of discovering exceptional cinema from different countries.
+
+## 1.2 Colour Palette
+
+Use a consistent premium visual identity.
+
+Primary colours:
+
+- Deep Sea Green: #063B35
+- Dark Emerald: #092A27
+- Deep Background: #071A19
+- Gold Accent: #D6AD55
+- Light Gold: #E8C77E
+- Warm White: #F5F3EC
+- Secondary Grey: #A7B2AE
+- Restrained Cinematic Red: #A83A36
+
+Use elegant gold highlights, subtle gradients, refined borders and cinematic lighting.
+
+Do not use too many colours.
+
+## 1.3 Typography
+
+Use premium, modern fonts.
+
+Suggested combinations:
+- Headings: Playfair Display or Cormorant Garamond.
+- Body: Inter or DM Sans.
+- Buttons and navigation: Inter.
+
+Maintain clear hierarchy, excellent readability and consistent spacing.
+
+## 1.4 Visual Elements
+
+Use:
+- High-quality movie posters.
+- Cinematic background artwork.
+- Elegant gold icons.
+- Country flags.
+- Globe and film-inspired illustrations.
+- Subtle glowing effects.
+- Smooth transitions.
+- Beautiful loading animations.
+
+Use consistent border radius, card styling, shadows and hover interactions.
+
+Avoid clutter, excessive animations and unnecessary pop-ups.
+
+---
+
+# PART 2: COMPLETE WEBSITE STRUCTURE
+
+Create the following pages and sections:
+
+1. Homepage.
+2. Explore Countries.
+3. Country Discovery Page.
+4. Language Selection.
+5. All Movies.
+6. Quick Spin.
+7. Movie Details Page.
+8. Search Results.
+9. Where to Watch.
+10. About Cinedeon.
+11. Contact.
+12. Privacy Policy.
+13. Terms and Conditions.
+14. Custom 404 Page.
+
+Create a consistent header, navigation, footer and reusable design system across the website.
+
+---
+
+# PART 3: HOMEPAGE – INTERACTIVE WORLD MAP
+
+This is the most important part of the website.
+
+The homepage must immediately create curiosity and encourage users to explore cinema from around the world.
+
+## 3.1 Hero Section
+
+Create a visually stunning full-width cinematic hero section.
+
+Headline:
+
+"ONE WORLD. THOUSANDS OF STORIES. ONE GREAT MOVIE."
+
+Supporting description:
+
+"Travel across borders through the magic of cinema. Discover extraordinary movies, explore different cultures and find your next unforgettable story."
+
+Primary CTA:
+"EXPLORE THE WORLD"
+
+Secondary CTA:
+"TRY QUICK SPIN"
+
+Add subtle cinematic background effects without distracting from the main experience.
+
+## 3.2 Interactive World Map
+
+Create a beautiful, interactive world map as the main visual attraction.
+
+Technical implementation:
+Use an interactive SVG world map with individually selectable country paths. React Simple Maps or an equivalent reliable mapping solution may be used.
+
+Requirements:
+
+- Display countries with recognizable geographical boundaries.
+- Every supported country must be individually clickable.
+- Highlight countries on mouse hover.
+- Show country names in attractive tooltips.
+- Use gold or emerald highlights for selected countries.
+- Add smooth hover and selection animations.
+- Support desktop mouse interaction and mobile touch interaction.
+- Make the map responsive.
+- Include zoom and reset controls if appropriate.
+- Include a searchable country selector as an alternative.
+- Display a clear selected-country state.
+
+Do not use a static world map image as a replacement for the interactive map.
+
+The map should look premium, elegant and immersive.
+
+## 3.3 Country Selection Interaction
+
+When a visitor clicks a country:
+
+1. Highlight the selected country.
+2. Display its name and flag.
+3. Show a short introduction to its film industry.
+4. Display the available movie count when data is loaded.
+5. Show available languages.
+6. Provide two prominent actions:
+
+   - EXPLORE MOVIES
+   - QUICK SPIN
+
+Navigate to the relevant country discovery page.
+
+## 3.4 Country Search
+
+Add a search field:
+
+"Search your favourite country..."
+
+Users should be able to search countries by name.
+
+Selecting a search result must highlight the country on the map and open its discovery experience.
+
+## 3.5 Additional Homepage Sections
+
+Below the world map, create:
+
+A. POPULAR CINEMA DESTINATIONS
+
+Display visually attractive country cards with flags and movie counts where verified.
+
+B. GLOBAL CINEMA HIGHLIGHTS
+
+Display selected highly rated international films.
+
+C. DISCOVER BY LANGUAGE
+
+Provide language-based movie discovery.
+
+D. HOW CINED EON WORKS
+
+Show a simple four-step journey:
+
+EXPLORE → SELECT → DISCOVER → WATCH
+
+E. QUICK SPIN PROMOTIONAL SECTION
+
+Headline:
+"TOO MANY MOVIES? LET FATE DECIDE."
+
+Button:
+"SPIN YOUR NEXT MOVIE"
+
+F. FOOTER
+
+Include brand logo, navigation, about, contact, policies and social links.
+
+---
+
+# PART 4: COUNTRY DISCOVERY PAGE
+
+Create a dedicated page for every selected country.
+
+Example:
+
+/country/india
+/country/japan
+/country/france
+/country/south-korea
+/country/italy
+
+Each country page should include:
+
+- Country name.
+- National flag.
+- Attractive country-themed banner.
+- Short introduction to its cinema.
+- Available movie count.
+- Available film languages.
+- Top-rated films.
+- Popular genres.
+- Movie discovery options.
+
+Use a clean, premium layout.
+
+## Language Filter
+
+When a country has multiple languages, display relevant language filters.
+
+Example: India
+
+Hindi | Tamil | Telugu | Malayalam | Kannada | Marathi | Bengali | English | All Languages
+
+Example: South Korea
+
+Korean | English | Other Available Languages
+
+Language options must be generated from actual movie metadata, not manually displayed without data support.
+
+Allow users to select one or multiple supported filters where practical.
+
+Include:
+
+- All Languages.
+- Highest Rated.
+- Latest Releases.
+- Popular Movies.
+- Genre Filter.
+
+Provide a clear RESET FILTERS option.
+
+---
+
+# PART 5: MOVIE DATABASE AND HIGHLY RATED MOVIE COLLECTION
+
+This is the core discovery engine.
+
+Display films associated with the selected country.
+
+Initial rating eligibility:
+
+8.0/10 and above.
+
+Make the rating threshold configurable rather than permanently hardcoded.
+
+Include a configurable minimum vote-count threshold to avoid misleading results from films with very few ratings.
+
+## Movie Card Design
+
+Every movie card must display:
+
+1. Movie poster.
+2. Movie title.
+3. Release year.
+4. Rating.
+5. Rating provider.
+6. Short synopsis.
+7. Country of origin.
+8. Original language.
+9. Genre.
+
+Use beautiful portrait-oriented poster cards.
+
+Desktop:
+Use a responsive grid of approximately 5 or 6 cards per row depending on screen width.
+
+Tablet:
+Use 3 or 4 cards per row.
+
+Mobile:
+Use a practical 2-column poster layout.
+
+On hover:
+- Slightly enlarge the poster.
+- Display a subtle gold border or glow.
+- Reveal a short movie description.
+- Show a VIEW DETAILS action.
+
+Do not distort movie posters.
+
+## Movie Sorting and Filtering
+
+Provide:
+
+- Highest Rated.
+- Release Year.
+- Popularity.
+- Genre.
+- Language.
+- Country.
+
+Add pagination or efficient load-more functionality.
+
+Do not load thousands of posters simultaneously.
+
+## Rating Rules
+
+Display ratings with their source clearly identified.
+
+For example:
+TMDB Rating: 8.4/10
+
+Never combine ratings from different providers as though they are equivalent.
+
+Handle missing ratings properly.
+
+---
+
+# PART 6: QUICK SPIN – CINED EON MOVIE ROULETTE
+
+This must become one of the signature features of Cinedeon.
+
+Create an exciting, interactive movie roulette experience.
+
+## 6.1 Design
+
+Create a large circular spinning wheel with:
+
+- Deep emerald and gold segments.
+- Elegant central spin button.
+- Gold pointer.
+- Smooth rotational animation.
+- Cinematic background.
+- Subtle glow effects.
+- Beautiful result-reveal animation.
+
+The interface should look premium, not like a basic gaming website.
+
+## 6.2 User Journey
+
+Step 1:
+Select a country.
+
+Step 2:
+Select a language, if desired.
+
+Step 3:
+Select the rating threshold or use the default 8.0+.
+
+Step 4:
+Click SPIN THE WHEEL.
+
+Step 5:
+The wheel spins and selects one eligible movie.
+
+Step 6:
+Reveal the selected movie with its poster and details.
+
+## 6.3 Movie Selection Logic
+
+The wheel must be connected to the actual filtered movie dataset.
+
+Selection must:
+
+- Include only eligible films.
+- Respect country selection.
+- Respect language selection.
+- Respect the configured rating threshold.
+- Respect the minimum vote count.
+- Use a genuinely random and fair selection algorithm.
+- Avoid recently selected titles within the same session when a sufficient selection pool exists.
+- Reset the exclusion history when necessary.
+- Clearly communicate when there are insufficient eligible movies.
+
+Use secure server-side selection logic where appropriate.
+
+Do not create a decorative spinning animation that selects an unrelated hardcoded movie.
+
+## 6.4 Result Display
+
+After the wheel stops, display:
+
+- Movie poster.
+- Movie title.
+- Release year.
+- Rating and provider.
+- Short synopsis.
+- Country.
+- Language.
+- Genre.
+
+Buttons:
+
+VIEW MOVIE DETAILS
+
+SPIN AGAIN
+
+SHARE THIS MOVIE
+
+Show a beautiful cinematic reveal animation.
+
+---
+
+# PART 7: INDIVIDUAL MOVIE DETAILS PAGE
+
+Every movie must have its own shareable detail page.
+
+Suggested URL structure:
+
+/movie/movie-title-movie-id
+
+Include:
+
+1. Large poster.
+2. Cinematic backdrop.
+3. Movie title.
+4. Original title.
+5. Release year.
+6. Rating and rating provider.
+7. Story synopsis.
+8. Runtime.
+9. Country of origin.
+10. Language.
+11. Genre.
+12. Director.
+13. Main cast.
+14. Trailer link where available.
+15. Legal viewing availability.
+
+Use an attractive layout with a large visual area and clear information hierarchy.
+
+## Additional Sections
+
+A. ABOUT THE FILM
+
+Show the detailed synopsis and film information.
+
+B. CAST AND CREW
+
+Display available principal cast and director information.
+
+C. OFFICIAL TRAILER
+
+Provide a trailer link or permitted embedded trailer.
+
+D. SIMILAR MOVIES
+
+Show relevant films based on genre, language or other available metadata.
+
+E. BACK TO COUNTRY
+
+Provide easy navigation to the original country collection.
+
+F. DISCOVER ANOTHER MOVIE
+
+Provide a link to Quick Spin.
+
+---
+
+# PART 8: WHERE TO WATCH – LEGAL STREAMING DISCOVERY
+
+Cinedeon is a movie discovery platform, not a streaming service.
+
+Never host, distribute or embed unauthorized films.
+
+Create a dedicated WHERE TO WATCH section.
+
+Show legal OTT, rental and purchase options when reliable provider data is available.
+
+Potential providers include:
+
+- Netflix.
+- Amazon Prime Video.
+- Disney+.
+- Apple TV.
+- YouTube Movies.
+- Other legitimate regional streaming platforms.
+
+Important implementation rules:
+
+- Use an authorized availability data provider.
+- Check availability according to the viewer's region.
+- Show the provider name and logo only where permitted.
+- Include direct viewing links when available.
+- Clearly identify subscription, rental and purchase options.
+- Show the last-checked date if supported.
+- Never invent streaming availability.
+- Never display a platform as available without verified data.
+- If availability data is missing, display:
+
+"Viewing information is currently unavailable. Please check your preferred streaming platform."
+
+Do not confuse movie metadata providers with streaming availability providers.
+
+Evaluate an appropriate separate availability API, subject to coverage, licensing and cost.
+
+---
+
+# PART 9: GLOBAL MOVIE SEARCH
+
+Create a premium search experience.
+
+Search placeholder:
+
+"Search movies, countries, languages..."
+
+Support searches by:
+
+- Movie title.
+- Original title.
+- Country.
+- Language.
+- Genre.
+- Director.
+
+Display search results with movie posters, titles, ratings and release years.
+
+Implement debounced search and loading indicators.
+
+Show helpful suggestions when no results are found.
+
+---
+
+# PART 10: ABOUT CINED EON
+
+Create an elegant brand story page.
+
+Heading:
+
+"THE WORLD IS FULL OF STORIES. LET'S DISCOVER THEM."
+
+Suggested content:
+
+Cinedeon is a global movie discovery and decision platform designed to make outstanding cinema from every corner of the world easier to discover.
+
+Our mission is to reduce the time people spend deciding what to watch while encouraging them to explore films, languages and cultures beyond familiar industries.
+
+Our vision is to connect audiences with extraordinary stories through a simple, enjoyable and trusted discovery experience.
+
+Brand promise:
+
+"Discover a film you would never have found — and find it in less than a minute."
+
+Add a premium cinematic visual treatment.
+
+---
+
+# PART 11: API INTEGRATION AND DATA ARCHITECTURE
+
+Use a reliable movie metadata provider.
+
+Evaluate TMDB as the primary movie metadata API.
+
+Before commercial launch, verify its current commercial licensing requirements, attribution rules, permitted use of posters and images, rate limits and costs.
+
+## Movie Metadata
+
+Retrieve supported information including:
+
+- Movie title.
+- Original title.
+- Movie ID.
+- Release date.
+- Poster.
+- Backdrop.
+- Overview.
+- Country of production.
+- Original language.
+- Spoken languages.
+- Genres.
+- Runtime.
+- Director.
+- Cast.
+- Rating.
+- Vote count.
+- Trailer references.
+
+Important:
+
+Country of production and original language must be handled separately.
+
+Do not assume that a film belongs to a country only because its filming location is there.
+
+For multi-country productions, use clearly documented country-association rules.
+
+## Streaming Availability
+
+Evaluate a separate authorized provider for legal streaming availability.
+
+Do not assume TMDB metadata access automatically grants commercial streaming availability rights.
+
+## Database
+
+Create a structured and maintainable data model.
+
+Suggested entities:
+
+COUNTRIES:
+- id
+- name
+- ISO country code
+- flag
+- map identifier
+
+LANGUAGES:
+- id
+- name
+- language code
+
+MOVIES:
+- id
+- external movie ID
+- title
+- original title
+- release year
+- synopsis
+- poster URL
+- backdrop URL
+- rating
+- rating source
+- vote count
+- runtime
+- original language
+- genres
+
+MOVIE_COUNTRIES:
+- movie ID
+- country ID
+- association type
+
+MOVIE_LANGUAGES:
+- movie ID
+- language ID
+
+STREAMING_PROVIDERS:
+- provider ID
+- name
+- logo
+- website
+
+MOVIE_AVAILABILITY:
+- movie ID
+- provider ID
+- region
+- access type
+- viewing URL
+- last checked
+
+APP_SETTINGS:
+- minimum rating
+- minimum vote count
+- default language
+- other configurable discovery rules
+
+Use suitable relational database technology where persistent storage is required.
+
+Implement caching to reduce unnecessary API calls.
+
+Create a data validation strategy for inconsistent country, language and rating information.
+
+---
+
+# PART 12: RECOMMENDED TECHNOLOGY STACK
+
+Build using a modern, scalable and maintainable architecture.
+
+Preferred stack:
+
+Frontend:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- React Router.
+- Lucide icons.
+
+Animation:
+- Framer Motion or Motion.
+
+World Map:
+- React Simple Maps or an equivalent interactive SVG mapping solution.
+
+Backend:
+- Secure server-side functions or an appropriate Node.js backend.
+
+Database:
+- PostgreSQL or Supabase where persistent storage is required.
+
+Movie API:
+- TMDB, subject to licensing approval.
+
+Streaming availability:
+- An authorized provider selected after evaluating coverage and commercial terms.
+
+Deployment:
+- A suitable production hosting platform.
+
+Architecture requirements:
+
+- Modular components.
+- Reusable UI.
+- Server-side API integration.
+- Secure API key handling.
+- Environment variables.
+- API caching.
+- Error handling.
+- Data validation.
+- Logging.
+- Documentation.
+
+Never expose private API keys in frontend JavaScript, source code or public environment variables.
+
+If using Supabase, configure Row Level Security where applicable.
+
+---
+
+# PART 13: ADMIN DASHBOARD – OPTIONAL MVP EXTENSION
+
+Create an admin-ready architecture.
+
+If practical within the initial implementation, build a protected admin dashboard.
+
+Potential functionality:
+
+- Manage country records.
+- Review movie information.
+- Manage featured films.
+- Adjust minimum rating threshold.
+- Adjust minimum vote count.
+- Review streaming availability.
+- Manage homepage featured sections.
+- View basic platform statistics.
+
+Admin pages must be protected by authentication and appropriate permissions.
+
+Never expose administrative functionality to ordinary visitors.
+
+If this is too large for the initial MVP, prepare the architecture and clearly identify it as a future development phase.
+
+---
+
+# PART 14: RESPONSIVE DESIGN
+
+The website must work beautifully across:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android smartphones.
+- iPhones.
+
+Desktop:
+- Large cinematic hero.
+- Interactive full-width map.
+- Spacious movie grids.
+- Premium navigation.
+
+Tablet:
+- Optimized map.
+- Adapted movie grid.
+- Touch-friendly interactions.
+
+Mobile:
+- Compact navigation.
+- Mobile-optimized map.
+- Two-column poster layout where appropriate.
+- Touch-friendly controls.
+- Properly scaled Quick Spin wheel.
+- Readable typography.
+- No horizontal overflow.
+
+Test responsiveness at common viewport sizes.
+
+Do not simply shrink the desktop layout to fit a mobile screen. Create an appropriate mobile experience.
+
+---
+
+# PART 15: PERFORMANCE, SECURITY AND SEO
+
+## Performance
+
+- Optimize movie posters and backdrop images.
+- Use lazy loading.
+- Use appropriate image sizes.
+- Implement efficient caching.
+- Avoid unnecessary API requests.
+- Use loading skeletons.
+- Minimize layout shifts.
+- Optimize JavaScript bundles.
+
+## Security
+
+- Protect API credentials.
+- Use HTTPS.
+- Validate user input.
+- Protect admin routes.
+- Use secure server-side functions.
+- Avoid exposing sensitive information.
+- Apply appropriate database access policies.
+
+## SEO
+
+Implement:
+
+- SEO-friendly URLs.
+- Unique page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Social sharing previews.
+- Canonical URLs.
+- Structured data where appropriate.
+- Indexable public movie detail pages where permitted.
+- Sitemap.
+- Robots.txt.
+
+## Accessibility
+
+Implement:
+
+- Keyboard navigation.
+- Visible focus indicators.
+- Accessible buttons.
+- Appropriate colour contrast.
+- Image alt text.
+- Accessible form labels.
+- Reduced-motion support.
+
+---
+
+# PART 16: LOADING, EMPTY AND ERROR STATES
+
+Create polished states for every important interaction.
+
+Examples:
+
+Loading:
+"Discovering extraordinary stories..."
+
+No eligible movies:
+"No highly rated movies are currently available for this selection. Try another language or country."
+
+API unavailable:
+"We're having trouble connecting to our movie database. Please try again shortly."
+
+No streaming availability:
+"Viewing information is currently unavailable."
+
+Missing poster:
+Display an elegant branded movie placeholder.
+
+No search results:
+"No movies found. Try another title or country."
+
+Never leave users with blank screens or broken layouts.
+
+---
+
+# PART 17: COMPLETE USER JOURNEY
+
+Implement the following end-to-end journey:
+
+OPEN CINED EON
+
+↓
+
+EXPLORE INTERACTIVE WORLD MAP
+
+↓
+
+SELECT A COUNTRY
+
+↓
+
+SELECT LANGUAGE (OPTIONAL)
+
+↓
+
+CHOOSE BETWEEN:
+
+A. EXPLORE ALL HIGHLY RATED MOVIES
+
+B. QUICK SPIN
+
+↓
+
+DISCOVER A MOVIE
+
+↓
+
+OPEN MOVIE DETAILS
+
+↓
+
+CHECK LEGAL VIEWING OPTIONS
+
+↓
+
+SHARE OR DISCOVER ANOTHER FILM
+
+The experience should be simple enough for a first-time visitor to discover a suitable movie in approximately one minute, subject to network and API response times.
+
+Public browsing must work without compulsory user registration.
+
+---
+
+# PART 18: DEVELOPMENT AND IMPLEMENTATION INSTRUCTIONS
+
+Follow this implementation order.
+
+PHASE 1 – FOUNDATION
+
+- Establish project architecture.
+- Set up React and TypeScript.
+- Create design system.
+- Implement responsive navigation.
+- Establish brand identity.
+
+PHASE 2 – HOMEPAGE
+
+- Build cinematic hero.
+- Implement interactive world map.
+- Add country search.
+- Implement country selection.
+- Build homepage discovery sections.
+
+PHASE 3 – MOVIE DISCOVERY
+
+- Create country pages.
+- Implement language filters.
+- Implement rating filters.
+- Build reusable movie cards.
+- Add sorting and search.
+
+PHASE 4 – QUICK SPIN
+
+- Create interactive spinning wheel.
+- Connect it to the eligible movie dataset.
+- Implement fair random selection.
+- Build movie result animation.
+- Implement spin-again functionality.
+
+PHASE 5 – MOVIE DETAILS
+
+- Create individual movie pages.
+- Implement metadata display.
+- Add cast, crew and trailer references.
+- Add similar movie suggestions.
+
+PHASE 6 – API AND DATABASE
+
+- Integrate movie metadata API.
+- Configure server-side API calls.
+- Implement data mapping and validation.
+- Implement caching.
+- Integrate authorized streaming availability where supported.
+
+PHASE 7 – QUALITY ASSURANCE
+
+- Test every interaction.
+- Test API responses.
+- Test country and language filters.
+- Test random selection logic.
+- Test mobile responsiveness.
+- Test error states.
+- Test browser compatibility.
+- Check accessibility and SEO.
+
+PHASE 8 – DEPLOYMENT PREPARATION
+
+- Prepare production configuration.
+- Document environment variables.
+- Prepare database setup.
+- Prepare hosting instructions.
+- Document API dependencies.
+- Document any remaining limitations.
+
+---
+
+# PART 19: STRICT FUNCTIONAL REQUIREMENTS
+
+The following features must work, not just appear visually:
+
+1. Every supported country on the map must be selectable.
+2. Country search must work.
+3. Country selection must navigate correctly.
+4. Language filtering must return relevant movies.
+5. Rating filtering must work.
+6. Movie cards must open their correct detail pages.
+7. Quick Spin must select from the actual eligible movie dataset.
+8. Quick Spin must respect country and language filters.
+9. Spin Again must work.
+10. Movie search must work.
+11. Streaming links must lead to legitimate destinations when verified.
+12. Share buttons must work.
+13. Navigation must work.
+14. Mobile navigation must work.
+15. Loading, empty and error states must be implemented.
+
+Do not create buttons without functionality.
+
+Do not use unrelated movie data to populate country results.
+
+Do not fabricate movie ratings, vote counts, country information, posters or streaming availability.
+
+If API credentials are not available, create clearly labelled sample data and a functional demonstration mode. Keep sample records separate from live verified records.
+
+Never describe demonstration information as live data.
+
+---
+
+# PART 20: FINAL ACCEPTANCE CRITERIA
+
+The website is considered ready for MVP review when:
+
+- The homepage has a fully interactive world map.
+- Country selection works.
+- Country-based movie discovery works.
+- Language selection works where relevant.
+- The configurable 8.0+ rating filter works.
+- Movie posters and metadata are displayed correctly.
+- The Quick Spin feature selects eligible movies.
+- Movie details pages work.
+- Legal viewing links are handled accurately.
+- The website works on mobile and desktop.
+- All main buttons and navigation are functional.
+- API failures are handled gracefully.
+- API keys are protected.
+- Basic SEO and accessibility are implemented.
+- The code is organized and maintainable.
+
+---
+
+# FINAL DESIGN EXPECTATION
+
+Create CINEDEON as a premium international movie discovery destination.
+
+The overall experience should feel like entering a beautiful global cinema universe.
+
+The interactive world map should be the signature feature.
+
+The movie collection should be visually rich.
+
+The Quick Spin should be exciting and genuinely useful.
+
+The movie details should be informative and trustworthy.
+
+The complete experience should be elegant, fast, intuitive, responsive and memorable.
+
+Most importantly:
+
+DO NOT DELIVER ONLY A HOMEPAGE.
+
+BUILD THE COMPLETE FUNCTIONAL MVP WITH ALL CORE PAGES, CONNECTED COMPONENTS, WORKING INTERACTIONS AND A MAINTAINABLE TECHNICAL FOUNDATION.
+
+Start by generating the complete application architecture and implementation plan. Then build the website in phases while preserving the visual identity and functionality across all pages.
+
+After implementation, run through the acceptance criteria and fix any broken interactions, missing pages or responsive layout issues before declaring the MVP complete.
